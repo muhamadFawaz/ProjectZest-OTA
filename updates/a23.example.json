@@ -1,0 +1,18 @@
+{
+  "_comment": "TEMPLATE ONLY - not read by the app. Copy an entry into updates/a23.json after a real release. All values are placeholders.",
+  "response": [
+    {
+      "datetime": 0,
+      "device": "<value of ro.unica.device, e.g. what build_info.txt says>",
+      "filename": "<exact-name-of-rom-zip>.zip",
+      "id": "<64 hex chars; UN1CA derives it from sha256 of (file hash + date)>",
+      "patch": "<security patch, e.g. YYYY-MM-DD>",
+      "size": 0,
+      "urls": ["https://pixeldrain.com/api/file/<PIXELDRAIN_FILE_ID>"],
+      "version": "<ro.unica.version of the release>",
+      "incremental": 0,
+      "sha256": "<64 lowercase hex chars: sha256sum of the ZIP>",
+      "changelog": "<plain text changelog shown in the app>"
+    }
+  ]
+}

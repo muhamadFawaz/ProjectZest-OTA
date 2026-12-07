@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.projectzest.ota'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.projectzest.ota'
+        minSdk 29
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0'
+
+        // Manifest location. Override at build time with: -PmanifestUrl=https://...
+        def url = project.findProperty('manifestUrl') ?:
+                'https://raw.githubusercontent.com/muhamadFawaz/ProjectZest-OTA/main/updates/a23.json'
+        buildConfigField 'String', 'MANIFEST_URL', "\"${url}\""
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // Only the debug build is produced by CI. It is signed with the auto-generated
+    // debug key. No signing keys or secrets are stored in this repository.
+}
