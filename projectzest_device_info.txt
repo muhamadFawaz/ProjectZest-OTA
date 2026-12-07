@@ -1,0 +1,21 @@
+adb shell getprop ro.product.device
+a36xq
+
+adb shell getprop ro.product.model
+SM-A366B
+
+adb shell getprop ro.build.display.id
+CP2A.260605.016.A366BXXUCDZIF
+
+adb shell getprop ro.build.version.incremental
+A366BXXUCDZIF
+
+adb shell getprop ro.build.date.utc
+1790578415
+
+adb shell getprop ro.build.fingerprint
+samsung/a36xqnnxx/a36xq:17/CP2A.260605.016/A366BXXUCDZIF:user/release-keys
+
+adb shell getprop ro.build.version.sdk
+37
+
