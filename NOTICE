@@ -1,0 +1,18 @@
+ProjectZest OTA Updater
+Copyright (C) 2026 ProjectZest. Licensed under the Apache License 2.0 (see LICENSE).
+
+Attribution
+-----------
+* LineageOS Updater (https://github.com/LineageOS/android_packages_apps_Updater,
+  Apache-2.0, Copyright The LineageOS Project): UN1CA's README credits it as the original
+  OTA updater implementation. This app follows the same general design (fetch a JSON list of
+  builds, download, verify) but is a new, independent, public-SDK-only implementation.
+  No LineageOS source code was copied into this repository.
+* UN1CA (https://github.com/salvogiangri/UN1CA, GPL-3.0, Copyright Salvo Giangreco): the manifest
+  field names (datetime, device, filename, id, patch, size, urls, version, incremental) and the
+  build_info.txt semantics are taken from scripts/generate_ota_manifest.sh and
+  scripts/utils/install_utils.sh. Only the data format was reproduced; no UN1CA code was copied.
+  tools/add_release.py is original code that mimics the manifest "id" recipe.
+
+If you copy actual source files from either project into this repository, keep their original
+copyright and license headers and add them to this notice.
